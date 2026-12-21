@@ -1,0 +1,29 @@
+[
+  {
+    "asset_id": "RES-001",
+    "name": "secure-cloud-storage",
+    "provider": "AWS",
+    "resource_type": "object_storage",
+    "public_access": false,
+    "encryption_enabled": true,
+    "logging_enabled": true
+  },
+  {
+    "asset_id": "RES-002",
+    "name": "insecure-ai-dataset-storage",
+    "provider": "Azure",
+    "resource_type": "object_storage",
+    "public_access": true,
+    "encryption_enabled": false,
+    "logging_enabled": false
+  },
+  {
+    "asset_id": "RES-003",
+    "name": "ai-model-artifact-storage",
+    "provider": "GCP",
+    "resource_type": "object_storage",
+    "public_access": false,
+    "encryption_enabled": true,
+    "logging_enabled": false
+  }
+]

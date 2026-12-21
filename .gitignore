@@ -1,0 +1,18 @@
+# Python virtual environment
+.venv/
+
+# Python cache and bytecode
+__pycache__/
+*.pyc
+*.pyo
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Log files
+*.log
+
+# Generated security reports
+reports/

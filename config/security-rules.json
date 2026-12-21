@@ -1,0 +1,20 @@
+[
+    {
+        "rule_id": "CSPM-001",
+        "title": "Public Access Enabled",
+        "severity": "HIGH",
+        "remediation": "Restrict public access to private resources."
+    },
+    {
+        "rule_id": "CSPM-002",
+        "title": "Encryption Disabled",
+        "severity": "HIGH",
+        "remediation": "Enable encryption according to security requirements."
+    },
+    {
+        "rule_id": "CSPM-003",
+        "title": "Logging Disabled",
+        "severity": "MEDIUM",
+        "remediation": "Enable required audit logging and verify log collection."
+    }
+]
